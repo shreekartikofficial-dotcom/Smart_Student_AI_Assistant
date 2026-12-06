@@ -1,0 +1,62 @@
+
+/* StudySmart AI - Final Dashboard Theme */
+
+.stApp {
+    background: #F8F7FC;
+    font-family: "Segoe UI", sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background: #EEE9FA;
+    border-right: 1px solid #DDD6F3;
+}
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+h1, h2, h3 {
+    color: #35245D;
+    font-weight: 700;
+}
+
+[data-testid="stMetric"] {
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    border: 1px solid #E6DFF5;
+    box-shadow: 0 4px 15px rgba(74, 48, 120, 0.06);
+}
+
+.stButton > button[kind="primary"] {
+    background: #7155D9;
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: #5C40C2;
+    color: white;
+}
+
+[data-testid="stForm"] {
+    background: #FFFFFF;
+    border: 1px solid #E6DFF5;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 16px;
+}
+
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+[data-testid="stProgressBar"] {
+    border-radius: 10px;
+}
